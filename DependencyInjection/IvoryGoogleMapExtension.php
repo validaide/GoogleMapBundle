@@ -15,7 +15,7 @@ use Symfony\Component\Serializer\SerializerInterface;
 
 class IvoryGoogleMapExtension extends ConfigurableExtension
 {
-    protected function loadInternal(array $config, ContainerBuilder $container)
+    protected function loadInternal(array $config, ContainerBuilder $container): void
     {
         $loader = new XmlFileLoader($container, new FileLocator(__DIR__ . '/../Resources/config'));
 
